@@ -1,8 +1,7 @@
 <!-- Header Banner (Capsule Render - Animated Gradient) -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:3B82F6,70:8B5CF6,100:06B6D4&height=210&section=header&text=Mishal%20S&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20ML%20Undergraduate%20%7C%20Full-Stack%20%26%20Generative%20AI%20Builder&descAlignY=62&descSize=19&descColor=E2E8F0&animation=fadeIn" alt="Mishal S Header Banner" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:3B82F6,70:8B5CF6,100:06B6D4&height=210&section=header&text=Mishal%20S&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=AI%20and%20ML%20Undergraduate%20%7C%20Full-Stack%20and%20Generative%20AI%20Builder&descAlignY=62&descSize=19&animation=fadeIn" alt="Mishal S Header Banner" />
 <!-- Animated Typing Introduction (Readme Typing SVG) -->
 <a href="https://github.com/mishal-2408">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=760&height=48&lines=B.Tech+AI+%26+ML+%40+Rajalakshmi+Engineering+College+(2024%E2%80%932028);Building+Full-Stack+Web+%26+AI-Assisted+Applications;Exploring+LLMs%2C+RAG+%26+Generative+AI+Integrations;SmartAbility+Hackathon+Winner+%7C+KONE+Elevate+Grand+Finalist" alt="Typing SVG Introduction" />
